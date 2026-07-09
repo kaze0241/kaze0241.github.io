@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동물들의 세계</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .animals-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .animal-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .animal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .animal-emoji {
+            width: 100%;
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .animal-info {
+            padding: 25px;
+        }
+
+        .animal-name {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .animal-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .animal-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .detail-item {
+            background: #f0f0f0;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .detail-label {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .detail-value {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 동물들의 세계</h1>
+
+        <div class="animals-grid">
+            <!-- 사자 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🦁</div>
+                <div class="animal-info">
+                    <div class="animal-name">사자</div>
+                    <div class="animal-description">
+                        포식자 중의 왕으로 알려진 사자는 강력한 힘과 용맹함으로 유명합니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">아프리카</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">육식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 코끼리 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🐘</div>
+                <div class="animal-info">
+                    <div class="animal-name">코끼리</div>
+                    <div class="animal-description">
+                        지구상에서 가장 큰 육상 동물로 뛰어난 지능과 기억력을 가지고 있습니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">아프리카, 아시아</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">초식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 펭귄 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🐧</div>
+                <div class="animal-info">
+                    <div class="animal-name">펭귄</div>
+                    <div class="animal-description">
+                        남극에 사는 귀여운 새로 물에서 탁월한 수영 능력을 자랑합니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">남극</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습habitat</div>
+                            <div class="detail-value">어류</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 기린 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🦒</div>
+                <div class="animal-info">
+                    <div class="animal-name">기린</div>
+                    <div class="animal-description">
+                        세계에서 가장 높은 동물로 긴 목을 이용해 높은 나뭇가지의 잎을 먹습니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">아프리카</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">초식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 돌고래 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🐬</div>
+                <div class="animal-info">
+                    <div class="animal-name">돌고래</div>
+                    <div class="animal-description">
+                        매우 똑똑하고 사교적인 해양 포유류로 음성 신호로 소통합니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">전 세계 바다</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">어류</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 호랑이 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🐯</div>
+                <div class="animal-info">
+                    <div class="animal-name">호랑이</div>
+                    <div class="animal-description">
+                        아시아의 대표 포식자로 아름다운 줄무늬와 놀라운 사냥 능력을 가집니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">아시아</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">육식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 판다 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🐼</div>
+                <div class="animal-info">
+                    <div class="animal-name">판다</div>
+                    <div class="animal-description">
+                        중국의 상징인 판다는 온순한 성격과 귀여운 외모로 사랑받습니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">중국</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">초식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 얼룩말 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🦓</div>
+                <div class="animal-info">
+                    <div class="animal-name">얼룩말</div>
+                    <div class="animal-description">
+                        독특한 검은색과 흰색 줄무늬가 특징인 아프리카의 동물입니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">아프리카</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">초식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 올빼미 -->
+            <div class="animal-card">
+                <div class="animal-emoji">🦉</div>
+                <div class="animal-info">
+                    <div class="animal-name">올빼미</div>
+                    <div class="animal-description">
+                        밤의 사냥꾼으로 뛰어난 야간 시력과 회전 가능한 목을 가졌습니다.
+                    </div>
+                    <div class="animal-details">
+                        <div class="detail-item">
+                            <div class="detail-label">서식지</div>
+                            <div class="detail-value">전 세계</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">식습관</div>
+                            <div class="detail-value">육식</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
